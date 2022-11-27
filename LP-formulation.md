@@ -70,4 +70,6 @@
 **Zielfunktion:** 
 
 $$\min \sum_{P}\frac{1}{\sum_{P_{P,A}\neq 0}1}\sum_{A,Z,R}\frac{1}{S_A}(1-Y_{A,Z,R,P})P_{P,A}$$
-äquivalent minimieren wir $$\sum_{P,A,Z,R} - \frac{P_{P,A}}{S_A\sum_{P_{P,A}\neq 0}1} Y_{A,Z,R,P}$$
+
+äquivalent minimieren wir
+$$\sum_{P,A,Z,R} - \frac{P_{P,A}}{S_A\sum_{P_{P,A}\neq 0}1} Y_{A,Z,R,P}$$
