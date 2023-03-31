@@ -43,7 +43,7 @@
 
 **Zusatzconstraints erfüllen:**
 
-* [PersonNotInterestedInAK] Wenn $P_{P,A}=0$, also echte Person $P$ ist nicht an AK $A$ interessiert:$$\forall Z,R: Y_{A,Z,R,P}=0$$
+* [PersonNotInterestedInAK] Wenn $P_{P,A}=0$, also echte Person $P$ ist nicht an AK $A$ interessiert: $$\forall Z,R: Y_{A,Z,R,P}=0$$
 
 
 * [PersonNeededForAK] Wenn echte Person $P$ für AK $A$ essentiell ist (note: mit Ungleichung oben kombinieren): $$\sum_{Z,R}Y_{A,Z,R,P}=S_A$$
