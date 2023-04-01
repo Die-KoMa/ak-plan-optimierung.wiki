@@ -1,5 +1,3 @@
-# New LP Formulation
-
 ### Notation
 
 * $P\in\mathcal P$ persons
