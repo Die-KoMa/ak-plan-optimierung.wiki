@@ -42,9 +42,12 @@ for each AK the distance of two timeslots where it happens can be at mosts its d
 
 #### Room capacities
 $$\forall A\in\mathcal A,R\in\mathcal R ~~~~~~~~ \sum_{P\in\mathcal P}F_{A,P}+nF_{A,R}\le n+C_R$$
+
 $$\forall A\in\mathcal A ~~~~~~~~ \sum_{R\in\mathcal R}F_{A,R}=1$$
+
 #### Required and uninterested people
 $$\forall A\in\mathcal A,P\in\mathcal P~~~~~~~~ F_{A,P}=1\text{ if $P$ is required for $A$}$$
+
 $$\forall A\in\mathcal A,P\in\mathcal P~~~~~~~~ F_{A,P}=0\text{ if $P_{P,A}=0$}$$
 
 #### Impossible constraints
