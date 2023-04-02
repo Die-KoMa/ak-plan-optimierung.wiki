@@ -3,19 +3,19 @@
 * $P\in\mathcal P$ persons
 * $R\in\mathcal R$ rooms
 * $A\in\mathcal A$ AKs
-* $T\in B\in\mathcal B$, where $T$ is a timeslot within a time block (usually a day), we write $\mathcal T:=\cup B$
+* $T\in B\in\mathcal B$, where $T$ is a timeslot within a time block $B$ (usually a day), we write $\mathcal T:=\cup B$
 
 ### Input/Constants
 
 * $D_A$: duraction of an AK
 * $C_R$: capacity of a room
-* $P_{A,P}\in\{0,1,\mu\}$: preference of $P$ (the higher the more important participation at $A$)
+* $P_{A,P}\in\{0,1,\mu\} $: preference of $P$ (the higher the more important participation at $A$)
 * $n$ number of people ( $\mathcal H^0(\mathcal P)$ )
 
 ### Variables:
 * $F_{A,X}$ denotes wether AK $A$ interacts with $X$
- - if $X\in\mathcal P$, $F_{A,X}$ iff $X$ participates at $A$
-TODO: other cases
+* if $X\in\mathcal P$, $F_{A,X}$ iff $X$ participates at $A$
+* TODO: other cases
 
 ### Cost function
 
