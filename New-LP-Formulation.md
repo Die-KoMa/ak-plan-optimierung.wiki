@@ -29,27 +29,26 @@ We normalize the value for each person by the number of positive preferences to 
 ### Constaints
 
 #### Conflicting AKs
-$$\forall (A,A')\in\binom{\mathcal A}2,X\in\mathcal R\cup\mathcal P,T\in\mathcal T F_{A,T}+F{A',T}+F_{A,X}+F{A',X} \le 3$$
+$$\forall (A,A')\in\binom{\mathcal A}2,X\in\mathcal R\cup\mathcal P,T\in\mathcal T~~~~~~~~ F_{A,T}+F{A',T}+F_{A,X}+F{A',X} \le 3$$
 For pair of AKs cannot happen at the same time with the same person or in the same room
 
 #### AK timing
-$$\forall A\in\mathcal A \sum_{T\in\mathcal T} F_{A,T}\ge D_A$$
-$$\forall A\in\mathcal A \sum_{B\in\mathcal B} F_{A,B}\le 1$$
-$$\forall A\in\mathcal A,B\in\mathcal B \sum_{T\in B} F_{A,T}\le D_AF_{A,B}$$
+$$\forall A\in\mathcal A ~~~~~~~~ \sum_{T\in\mathcal T}F_{A,T}\ge D_A$$
+$$\forall A\in\mathcal A ~~~~~~~~ \sum_{B\in\mathcal B}F_{A,B}\le 1$$
+$$\forall A\in\mathcal A,B\in\mathcal B ~~~~~~~~ \sum_{T\in B}F_{A,T}\le D_AF_{A,B}$$
 each AK can happen in at most one block
-$$\forall A\in\mathcal A,B\in\mathcal B,T,T'\in\binom B2, |T-T'|>=D_A F_{A,T}+F_{A,T'}\le 1$$
+$$\forall A\in\mathcal A,B\in\mathcal B,T,T'\in\binom B2, |T-T'|>=D_A~~~~~~~~ F_{A,T}+F_{A,T'}\le 1$$
 for each AK the distance of two timeslots where it happens can be at mosts its duration. We only need to check timeslots in the same block because of the previous constraint.
 
 #### Room capacities
-$$\forall A\in\mathcal A,R\in\mathcal R \sum_{P\in\mathcal P}F_{A,P}+nF_{A,R}\le n+C_R$$
+$$\forall A\in\mathcal A,R\in\mathcal R ~~~~~~~~ \sum_{P\in\mathcal P}F_{A,P}+nF_{A,R}\le n+C_R$$
 
 #### Required and uninterested people
-$$\forall A\in\mathcal A,P\in\mathcal P F_{A,P}=1\text{ if $P$ is required for $A$}$$
-$$\forall A\in\mathcal A,P\in\mathcal P F_{A,P}=0\text{ if $P_{P,A}=0$}$$
+$$\forall A\in\mathcal A,P\in\mathcal P~~~~~~~~ F_{A,P}=1\text{ if $P$ is required for $A$}$$
+$$\forall A\in\mathcal A,P\in\mathcal P~~~~~~~~ F_{A,P}=0\text{ if $P_{P,A}=0$}$$
 
 #### Impossible constraints
 There are some more constraints, eg. some AKs need a beamer and only some rooms offer them
-$$\forall X,Y\in\mathcal P\cup\mathcal R\cup\mathcal T,A\in\mathcal A F_{A,X}+F_{A,Y}\le1\text{ if $X$ and $Y$ cannot be combined}$$
-$$\forall X\in\mathcal R\cup\mathcal T,A\in\mathcal A F_{A,X}=0\text{ if $A$ cannot happen at $X$}$$
+$$\forall X,Y\in\mathcal P\cup\mathcal R\cup\mathcal T,A\in\mathcal A~~~~~~~~ F_{A,X}+F_{A,Y}\le1\text{ if $X$ and $Y$ cannot be combined}$$
+$$\forall X\in\mathcal R\cup\mathcal T,A\in\mathcal A~~~~~~~~ F_{A,X}=0\text{ if $A$ cannot happen at $X$}$$
 more on how this is implemented can be read in the input specification
-
