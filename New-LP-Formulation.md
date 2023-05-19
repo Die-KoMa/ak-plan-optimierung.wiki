@@ -50,7 +50,7 @@ $$\forall A\in\mathcal A,P\in\mathcal P~~~~~~~~ F_{A,P}=1\text{ if $P$ is requir
 
 $$\forall A\in\mathcal A,P\in\mathcal P~~~~~~~~ F_{A,P}=0\text{ if $P_{P,A}=0$}$$
 
-#### Impossible constraints
+#### RaumZeit constraints
 There are some more constraints, eg. some AKs need a beamer and only some rooms offer them
 $$\forall X,Y\in\mathcal P\cup\mathcal R\cup\mathcal T,A\in\mathcal A~~~~~~~~ F_{A,X}+F_{A,Y}\le1\text{ if $X$ and $Y$ cannot be combined}$$
 $$\forall X\in\mathcal R\cup\mathcal T,A\in\mathcal A~~~~~~~~ F_{A,X}=0\text{ if $A$ cannot happen at $X$}$$
