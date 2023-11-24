@@ -29,7 +29,7 @@ We normalize the value for each person by the number of positive preferences to 
 ### Constaints
 
 #### Conflicting AKs
-$$\forall (A,A')\in\binom{\mathcal A}2,X\in\mathcal R\cup\mathcal P,T\in\mathcal T~~~~~~~~ F_{A,T}+F{A',T}+F_{A,X}+F{A',X} \le 3$$
+$$\forall (A,A')\in\binom{\mathcal A}2,X\in\mathcal R\cup\mathcal P,T\in\mathcal T~~~~~~~~ F_{A,T}+F_{A',T}+F_{A,X}+F_{A',X} \le 3$$
 For pair of AKs cannot happen at the same time with the same person or in the same room
 
 #### AK timing
