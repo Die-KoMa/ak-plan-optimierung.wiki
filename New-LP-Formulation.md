@@ -41,7 +41,8 @@ $$\forall A\in\mathcal A,B\in\mathcal B,T,T'\in\binom B2, |T-T'|>=D_A~~~~~~~~ F_
 for each AK the distance of two timeslots where it happens can be at mosts its duration. We only need to check timeslots in the same block because of the previous constraint.
 
 #### Room capacities
-$$\forall A\in\mathcal A,R\in\mathcal R ~~~~~~~~ \sum_{P\in\mathcal P}F_{A,P}+nF_{A,R}\le n+C_R$$
+$$\forall A\in\mathcal A,R\in\mathcal R ~~~~~~~~ \sum_{P\in\mathcal P}F_{A,P}+n_AF_{A,R}\le n_A+C_R$$
+Here $n_A$ denotes the total number of people with non-zero interest in $A$. For this cost function it is never helpful to let someone participate at some AK if they are not interested. We could also use the global constant $n$ (total number of people), but this way we hope to improve the runtime.
 
 $$\forall A\in\mathcal A ~~~~~~~~ \sum_{R\in\mathcal R}F_{A,R}=1$$
 
