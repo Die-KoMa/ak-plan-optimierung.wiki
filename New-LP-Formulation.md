@@ -7,15 +7,15 @@
 
 ### Input/Constants
 
-* $D_A$: duraction of an AK
+* $D_A$: duration of an AK
 * $C_R$: capacity of a room
 * $P_{A,P}\in\{0,1,\mu\} $: preference of $P$ (the higher the more important participation at $A$)
 * $n$ number of people ( $\mathcal H^0(\mathcal P)$ )
 
 ### Variables:
-* $F_{A,X}$ denotes wether AK $A$ interacts with $X$
+* $F_{A,X}$ denotes whether AK $A$ interacts with $X$
 * if $X\in\mathcal P$, $F_{A,X}$ iff $X$ participates at $A$
-* TODO: other cases
+* $W_{T,P}$ denotes whether Person $P$ is working at time $T$
 
 ### Cost function
 
@@ -63,3 +63,13 @@ $$\forall X,Y\in\mathcal P\cup\mathcal R\cup\mathcal T,A\in\mathcal A~~~~~~~~ F_
 $$\forall X\in\mathcal R\cup\mathcal T,A\in\mathcal A~~~~~~~~ F_{A,X}=0\text{ if $A$ cannot happen at $X$}$$
 
 more on how this is implemented can be read in the input specification
+
+
+##### Break constraints
+To formulate the break constraints we first ensure $W_{T,P}$ is not 0 if person $P$ works at time $T$.
+
+$$\forall T\in\mathcal T,P\in\mathcal P,A\in\mathcal A F_{A,T} + F_{A,P}\le W_{T,P}+1$$
+
+Then for each sequence $(T_0,\dots,T_k)$ (where $k$ is the maximum number of timeslots without break), we ensure each person is not working in each timeslot:
+
+$$\forall P\in\mathcal P \sum_{i=0}^k\W_{T_i,P}\le k$$
