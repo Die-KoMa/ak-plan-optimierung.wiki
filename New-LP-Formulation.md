@@ -68,8 +68,8 @@ more on how this is implemented can be read in the input specification
 ##### Break constraints
 To formulate the break constraints we first ensure $W_{T,P}$ is not 0 if person $P$ works at time $T$.
 
-$$\forall T\in\mathcal T,P\in\mathcal P,A\in\mathcal A F_{A,T} + F_{A,P}\le W_{T,P}+1$$
+$$\forall T\in\mathcal T,P\in\mathcal P,A\in\mathcal A~~~~~~~~ F_{A,T} + F_{A,P}\le W_{T,P}+1$$
 
 Then for each sequence $(T_0,\dots,T_k)$ (where $k$ is the maximum number of timeslots without break), we ensure each person is not working in each timeslot:
 
-$$\forall P\in\mathcal P \sum_{i=0}^k W_{T_i,P}\le k$$
+$$\forall P\in\mathcal P~~~~~~~~ \sum_{i=0}^k W_{T_i,P}\le k$$
