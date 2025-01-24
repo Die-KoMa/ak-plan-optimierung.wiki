@@ -42,7 +42,10 @@
         {
             "id": "UNIQUE ID OF AN AK",
             "duration": NUMBER OF CONSECUTIVE SLOT UNITS (int),
-            "properties": {},
+            "properties": {
+                "conflicts": [ "ID OF AN AK", "ID OF ANOTHER AK" ],
+                "dependencies": [ "ID OF AN AK", "ID OF ANOTHER AK" ],
+            },
             "room_constraints": [
                 "constraint_label_1",
                 "constraint_label_2"
