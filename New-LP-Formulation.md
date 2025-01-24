@@ -65,7 +65,7 @@ $$\forall X\in\mathcal R\cup\mathcal T,A\in\mathcal A~~~~~~~~ F_{A,X}=0\text{ if
 more on how this is implemented can be read in the input specification
 
 
-##### Break constraints
+#### Break constraints
 To formulate the break constraints we first ensure $W_{T,P}$ is not 0 if person $P$ works at time $T$.
 
 $$\forall T\in\mathcal T,P\in\mathcal P,A\in\mathcal A~~~~~~~~ F_{A,T} + F_{A,P}\le W_{T,P}+1$$
@@ -73,3 +73,17 @@ $$\forall T\in\mathcal T,P\in\mathcal P,A\in\mathcal A~~~~~~~~ F_{A,T} + F_{A,P}
 Then for each sequence $(T_0,\dots,T_k)$ (where $k$ is the maximum number of timeslots without break), we ensure each person is not working in each timeslot:
 
 $$\forall P\in\mathcal P~~~~~~~~ \sum_{i=0}^k W_{T_i,P}\le k$$
+
+#### AK Conflicts
+For an AK $A$ let $\mathcal{C}$ be the set of AKs which are in conflict to $A$, i.e.
+ - each $B\in \mathcal{C}$ may not overlap with $A$
+
+$$\forall $T\in\mathcal T,B\in\mathcal C~~~~~~~~ F_{A,T} + F_{B,T} \le 1 $$
+
+#### AK Dependencies
+For an AK $A$ let $\mathcal{D}$ the set of AKs that $A$ depends on, i.e.
+ - each $B\in\mathcal{D}$ must be finished before $A$ starts.
+
+$$\forall T\in\mathcal T~~~~~~~~ \sum_{T'\ge T}\sum_{B\in \mathcal{D}}F_{B,T'}\le F_{A,T}$$
+
+This works because all AKs have to be scheduled at some time so if they are not scheduled later, they are scheduled before.
