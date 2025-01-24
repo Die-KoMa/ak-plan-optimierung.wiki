@@ -32,8 +32,6 @@
 * 
 
 #### Todos
-* export constraints that AKs are scheduled non-parallel
-* export constraints that AKs are before some other AKs
 
 #### JSON
 ```json
