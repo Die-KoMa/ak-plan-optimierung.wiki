@@ -26,7 +26,7 @@
     * Timeslot is suitable for reso AKs, ..
 * Properties of an AK may be stored in the `properties` field
 * `capacity` can be `-1` to denote unbounded capacity
-* timeslot ids are ordered chronologically, i.e., timeslot with id `x` is before timeslot with id `y` iff `x < y`, but not necessarily consecutive (i.e., there might be ids `1, 2, 3` and `5`, but not `4`)
+* timeslot ids are ordered chronologically, i.e., timeslot with id `x` is before timeslot with id `y` iff `x < y`, but not necessarily consecutive (i.e., there might be ids `1, 2, 3` and `5`, but not `4`). The comparision is done after having casted the ids to ints (so they need to be castable to ints).
 
 #### Requirements on the frontend
 * 
