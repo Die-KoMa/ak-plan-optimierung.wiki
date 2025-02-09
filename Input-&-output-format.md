@@ -107,7 +107,7 @@
         "blocks": [
             [
                 {
-                    "id": "UNIQUE (CHRONOLOGICAL) ID OF THE TIME SLOT",
+                    "id": "UNIQUE (CHRONOLOGICAL) ID OF THE TIME SLOT CASTABLE TO INT",
                     "info": {
                         "start": "Start date & time"
                     },
