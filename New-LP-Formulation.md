@@ -84,6 +84,10 @@ $$\forall $T\in\mathcal T,B\in\mathcal C~~~~~~~~ F_{A,T} + F_{B,T} \le 1 $$
 For an AK $A$ let $\mathcal{D}$ the set of AKs that $A$ depends on, i.e.
  - each $B\in\mathcal{D}$ must be finished before $A$ starts.
 
-$$\forall T\in\mathcal T~~~~~~~~ \sum_{T'\ge T}\sum_{B\in \mathcal{D}}F_{B,T'}\le F_{A,T}$$
+First we add all dependencies as conflict to ensure they are not scheduled in parallel or overlapping. (And add the constraints mentioned above).
 
-This works because all AKs have to be scheduled at some time so if they are not scheduled later, they are scheduled before.
+Then to ensure they are not scheduled later we add: 
+$$\forall T\in\mathcal T, B\in\mathcal D~~~~~~~ F_{B,T}\le \sum_{T' < T} F_{A,T'}$$
+We need the conflict because otherwise if $A$ has duration greater than 1 $B$ could overlap.
+
+This works because all AKs have to be scheduled at some time so if they are not scheduled later or in parallel, they are scheduled before.
