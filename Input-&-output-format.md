@@ -38,7 +38,7 @@
 {
     "aks": [
         {
-            "id": UNIQUE ID OF AN AK,
+            "id": UNIQUE ID OF AN AK (int),
             "duration": NUMBER OF CONSECUTIVE SLOT UNITS (int),
             "properties": {
                 "conflicts": [ "ID OF AN AK", "ID OF ANOTHER AK" ],
@@ -62,7 +62,7 @@
     ],
     "rooms": [
         {
-            "id": UNIQUE ID OF A ROOM,
+            "id": UNIQUE ID OF A ROOM (int),
             "info": {
                 "name": "Name of the room"
             },
@@ -79,7 +79,7 @@
     ],
     "participants": [
         {    
-            "id": UNIQUE ID OF A PARTICIPANT,
+            "id": UNIQUE ID OF A PARTICIPANT (int),
             "info": {
                 "name": "Name of the Person"
             },
@@ -107,7 +107,7 @@
         "blocks": [
             [
                 {
-                    "id": UNIQUE (CHRONOLOGICAL) ID OF THE TIME SLOT,
+                    "id": UNIQUE (CHRONOLOGICAL) ID OF THE TIME SLOT (int),
                     "info": {
                         "start": "Start date & time"
                     },
@@ -138,10 +138,10 @@
 {
     "scheduled_aks": [
         {
-            "ak_id": "UNIQUE ID OF THE AK",
-            "room_id": "UNIQUE ID OF A ROOM",
-            "timeslot_ids": ["time_slot_id"],
-            "participant_ids": ["participant_id"],
+            "ak_id": UNIQUE ID OF THE ,
+            "room_id": UNIQUE ID OF A ROOM,
+            "timeslot_ids": [time_slot_id],
+            "participant_ids": [participant_id],
         }
     ],
     "input": JSON INPUT FROM ABOVE
