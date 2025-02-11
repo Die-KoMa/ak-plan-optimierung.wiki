@@ -38,7 +38,7 @@
 {
     "aks": [
         {
-            "id": "UNIQUE ID OF AN AK",
+            "id": UNIQUE ID OF AN AK,
             "duration": NUMBER OF CONSECUTIVE SLOT UNITS (int),
             "properties": {
                 "conflicts": [ "ID OF AN AK", "ID OF ANOTHER AK" ],
@@ -62,7 +62,7 @@
     ],
     "rooms": [
         {
-            "id": "UNIQUE ID OF A ROOM",
+            "id": UNIQUE ID OF A ROOM,
             "info": {
                 "name": "Name of the room"
             },
@@ -79,7 +79,7 @@
     ],
     "participants": [
         {    
-            "id": "UNIQUE ID OF A PARTICIPANT",
+            "id": UNIQUE ID OF A PARTICIPANT,
             "info": {
                 "name": "Name of the Person"
             },
@@ -107,7 +107,7 @@
         "blocks": [
             [
                 {
-                    "id": "UNIQUE (CHRONOLOGICAL) ID OF THE TIME SLOT CASTABLE TO INT",
+                    "id": UNIQUE (CHRONOLOGICAL) ID OF THE TIME SLOT,
                     "info": {
                         "start": "Start date & time"
                     },
