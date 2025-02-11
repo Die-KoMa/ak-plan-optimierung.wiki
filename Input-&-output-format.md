@@ -9,7 +9,7 @@
 * The list of Blocks is sorted chronological
 * `info` fields are *not* used in the solver (only for debugging or output)
 * `constraint_labels` are unique respectively
-* All IDs are unique respectively
+* All IDs are unique respectively **IDs are changed from strings to int in [#15](https://github.com/Die-KoMa/ak-plan-optimierung/pull/15)**
 * `participants.preferences` contains only the AKs with non-zero preferences. For AKs not contained, a zero preference is assumed
 
 #### Notes
