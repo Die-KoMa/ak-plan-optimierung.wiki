@@ -29,6 +29,7 @@
 * `capacity` can be `-1` to denote unbounded capacity
 * timeslot ids are ordered chronologically, i.e., timeslot with id `x` is before timeslot with id `y` iff `x < y`, but not necessarily consecutive (i.e., there might be ids `1, 2, 3` and `5`, but not `4`). The comparision is done after having casted the ids to ints (so they need to be castable to ints).
 * The `scheduled_aks` and `config` fields are optional.
+* AKs set via the `scheduled_aks` field are not moved in time, their room may be changed if the corresponding setting is set.
 
 #### Todos
 
