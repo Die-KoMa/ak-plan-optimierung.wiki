@@ -11,6 +11,7 @@
 * `constraint_labels` are unique respectively
 * All IDs are unique respectively **IDs are changed from strings to int in [#15](https://github.com/Die-KoMa/ak-plan-optimierung/pull/15)**
 * `participants.preferences` contains only the AKs with non-zero preferences. For AKs not contained, a zero preference is assumed
+* The Aks scheduled in `scheduled_aks` do not violate any of the given contstraints.
 
 #### Notes
 * `info` fields may contain more information than specified here
