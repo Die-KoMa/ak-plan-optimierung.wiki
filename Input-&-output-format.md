@@ -119,6 +119,20 @@
             ]
         ]
     },
+    "scheduled_aks": [
+        {
+            "ak_id": UNIQUE ID OF THE ,
+            "room_id": UNIQUE ID OF A ROOM,
+            "timeslot_ids": [time_slot_id],
+            "participant_ids": [participant_id],
+        }
+    ],
+    "config": {
+        "mu": VALUE OF MU,
+        "allow_unscheduled_aks": Boolean,
+        "allow_changing_rooms": Boolean,
+        "max_num_timeslots_before_break": Integer
+    },
     "info": {}
 }
 ```
