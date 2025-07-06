@@ -34,10 +34,13 @@ For pair of AKs cannot happen at the same time with the same person or in the sa
 
 #### AK timing
 $$\forall A\in\mathcal A ~~~~~~~~ \sum_{T\in\mathcal T}F_{A,T}\ge D_A$$
+
 $$\forall A\in\mathcal A ~~~~~~~~ \sum_{B\in\mathcal B}F_{A,B}\le 1$$
-$$\forall A\in\mathcal A,B\in\mathcal B ~~~~~~~~ \sum_{T\in B}F_{A,T}\le D_AF_{A,B}$$
-each AK can happen in at most one block
+
+$$\forall A\in\mathcal A,B\in\mathcal B ~~~~~~~~ F_{A,T}\le F_{A,B}$$ 
+
 $$\forall A\in\mathcal A,B\in\mathcal B,T,T'\in\binom B2, |T-T'|>=D_A~~~~~~~~ F_{A,T}+F_{A,T'}\le 1$$
+
 for each AK the distance of two timeslots where it happens can be at mosts its duration. We only need to check timeslots in the same block because of the previous constraint.
 
 #### Room capacities
