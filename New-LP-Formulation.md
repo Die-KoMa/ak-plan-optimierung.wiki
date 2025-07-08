@@ -89,8 +89,10 @@ For an AK $A$ let $\mathcal{D}$ the set of AKs that $A$ depends on, i.e.
 
 First we add all dependencies as conflict to ensure they are not scheduled in parallel or overlapping. (And add the constraints mentioned above).
 
-Then to ensure they are not scheduled later we add: 
+Then to ensure they are not scheduled later we add:
+
 $$\forall T\in\mathcal T, B\in\mathcal D~~~~~~~ F_{B,T}\le \sum_{T' < T} F_{A,T'}$$
+
 We need the conflict because otherwise if $A$ has duration greater than 1 $B$ could overlap.
 
 This works because all AKs have to be scheduled at some time so if they are not scheduled later or in parallel, they are scheduled before.
